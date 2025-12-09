@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <title>M3 - Bootstrap</title>
+  </head>
+  <!-- navar and scrollspy -->
+  <div class="navbar navbar-expand-lg sticky-top">
+    <div class="container-fluid">
+      <a href="/" class="navbar-brand">CODINGAL</a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navigationArea"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navigationArea">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a href="#home" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a
+              href="#"
+              class="nav-link dropdown-toggle"
+              role="button"
+              data-bs-toggle="dropdown"
+              >Services</a
+            >
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Service 1</a></li>
+              <li><a class="dropdown-item" href="#">Service 2</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a href="#about" class="nav-link">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <body>
+    <!-- My first Grid -->
+    <!-- Let's experiment with grid -->
+    <!-- Grids for desktop = col-lg-*-->
+    <div class="row" id="home">
+      <div class="col-md-6 col-lg-3 p-5 bg-primary">Col 1</div>
+      <div class="col-md-6 col-lg-3 p-5 bg-success">Col 2</div>
+      <div class="col-md-6 col-lg-3 p-5 bg-warning">Col 3</div>
+      <div class="col-md-6 col-lg-3 p-5 bg-danger">Col 3</div>
+    </div>
+
+    <!-- Display headings, small, dl -->
+    <h1 class="display-1">Display 1</h1>
+    <h1 class="display-2">Display 2</h1>
+    <h1 class="display-3">Display 3</h1>
+    <h1 class="display-4">Display 4</h1>
+    <h1 class="display-5">Display 5</h1>
+    <h1 class="display-6">Display 6</h1>
+
+    <p class="small">Small text</p>
+
+    <dl>
+      <dt>HTML</dt>
+      <dd>A markup language used for creating web pages.</dd>
+      <dt>CSS</dt>
+      <dd>
+        A style sheet language used for describing the presentation of a
+        document written in HTML.
+      </dd>
+    </dl>
+
+    <!-- mark and code -->
+    <div class="container mt-5">
+      <h2>Example of <code>&lt;mark&gt;</code> in Bootstrap</h2>
+      <p>
+        This is an example of using the
+        <span class="mark">mark element</span> to highlight some text in a
+        sentence.
+      </p>
+    </div>
+
+    <!-- typography -->
+    <h1 class="display-1">Display 1</h1>
+    <h1 class="display-2">Display 2</h1>
+    <h1 class="display-3">Display 3</h1>
+    <h1 class="display-4">Display 4</h1>
+    <h1 class="display-5">Display 5</h1>
+    <h1 class="display-6">Display 6</h1>
+
+    <p class="small">Small text</p>
+    <p class="lead">This is a lead paragraph</p>
+
+    <p class="h1">h1. Bootstrap heading</p>
+    <p class="h2">h2. Bootstrap heading</p>
+    <p class="h3">h3. Bootstrap heading</p>
+    <p class="h4">h4. Bootstrap heading</p>
+    <p class="h5">h5. Bootstrap heading</p>
+    <p class="h6">h6. Bootstrap heading</p>
+
+    <p class="border text-center">Lorem, ipsum dolor.</p>
+    <p class="border text-end">Lorem, ipsum dolor.</p>
+
+    <blockquote class="blockquote">
+      Lorem ipsum dolor, sit amet consectetur adipisicing elit. Animi, cumque?
+    </blockquote>
+
+    <blockquote class="blockquote-footer">
+      Lorem ipsum dolor, sit amet consectetur adipisicing elit. Animi, cumque?
+    </blockquote>
+
+    <!-- containers -->
+    <div class="container bg-light my-5 p-5">
+      <h1>This is a Heading 1</h1>
+      <p>This is the lead paragraph 1</p>
+      <a href="https://google.com" class="btn btn-primary">Know more</a>
+    </div>
+
+    <div class="container-fuild bg-light my-5 p-5">
+      <h1>This is a Heading 2</h1>
+      <p>This is the lead paragraph 2</p>
+      <a href="https://google.com" class="btn btn-primary">Know more</a>
+    </div>
+
+    <!-- color and border -->
+    <h1 class="bg-secondary text-light border border-dark rounded p-3 my-3">
+      Color and border
+    </h1>
+
+    <!-- Jumbotron -->
+    <div class="jumbotron my-5" id="about">
+      <h1>Lorem ipsum dolor sit amet.</h1>
+      <p>
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Rerum
+        laboriosam optio quia ab vel, beatae, eveniet ut ullam perferendis
+        laborum id doloremque similique aliquam aut recusandae molestiae maxime
+        debitis nostrum!
+      </p>
+      <a href="/" class="btn btn-success">Apply Now</a>
+    </div>
+
+    <!-- badges -->
+    <div class="container">
+      <span class="badge badge-dark">Write</span>
+      <span class="badge badge-primary">Inbox</span>
+      <span class="badge badge-warning">Drafts</span>
+      <span class="badge badge-success">Sent Items</span>
+      <span class="badge badge-danger">Outbox</span>
+    </div>
+
+    <!-- progress bar -->
+    <div class="progress my-5">
+      <div class="progress-bar bg-primary" style="width: 75%">77%</div>
+    </div>
+
+    <!-- cards -->
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">Card Title</div>
+      </div>
+      <div class="card-body">
+        <img
+          src="https://miro.medium.com/v2/resize:fit:1400/1*wLCHEekWiQAj-Q-Fg_8zcg.jpeg"
+          alt="Kung fu panda"
+          class="card-img"
+        />
+        <div class="card-text">
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aliquam
+          necessitatibus eveniet enim a! Animi, repellendus autem aspernatur
+          sint suscipit, impedit dolorem nemo sed provident dolor, facilis
+          reprehenderit nam dolores illum?
+        </div>
+        <a href="/" class="card-link">Watch the movie</a>
+      </div>
+      <div class="card-footer">copyright &copy; 2025</div>
+    </div>
+
+    <!-- spinner -->
+    <div class="spinner-border my-5 text-danger"></div>
+
+    <!-- pagination -->
+    <ul class="pagination" id="contact">
+      <li class="page-item">
+        <a class="page-link" href="">Prev</a>
+      </li>
+      <li class="page-item active">
+        <a class="page-link" href="">1</a>
+      </li>
+      <li class="page-item">
+        <a class="page-link" href="">2</a>
+      </li>
+      <li class="page-item">
+        <a class="page-link" href="">3</a>
+      </li>
+      <li class="page-item">
+        <a class="page-link" href="">Next</a>
+      </li>
+    </ul>
+
+    <!-- Carousel -->
+    <div id="carouselIndicator" class="carousel">
+      <div class="carousel-indicators">
+        <button
+          type="button"
+          data-bs-target="#carouselIndicator"
+          data-bs-slide-to="0"
+          class="active"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselIndicator"
+          data-bs-slide-to="1"
+        ></button>
+        <button
+          type="button"
+          data-bs-target="#carouselIndicator"
+          data-bs-slide-to="2"
+        ></button>
+      </div>
+
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img
+            src="https://pixel.disco.nowtv.it/uuid/25af6fe8-0d2d-4173-8811-82389864e1da/LAND_16_9?language=it-IT&proposition=NOWOTT&version=50852acd-e783-3664-8768-ddccfd3e8322"
+            alt="KP1"
+            class="d-block w-100"
+          />
+        </div>
+        <div class="carousel-item">
+          <img
+            src="https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/03/every-kung-fu-panda-movie-ranked.jpg?w=1200&h=675&fit=crop"
+            alt="KP2"
+            class="d-block w-100"
+          />
+        </div>
+        <div class="carousel-item">
+          <img
+            src="https://miro.medium.com/v2/resize:fit:1400/1*wLCHEekWiQAj-Q-Fg_8zcg.jpeg"
+            alt="KP3"
+            class="d-block w-100"
+          />
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselIndicator"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselIndicator"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+
+    <!-- scrollspy -->
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- jQuery library -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.slim.min.js"></script>
+
+    <!-- Popper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
